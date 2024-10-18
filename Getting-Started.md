@@ -5,6 +5,7 @@ This guide is intended to support with getting the plugin setup and working on y
 ## Prerequisites
 In order to use the plugin, you will need to have:
 * WooCommerce installed and setup on your WordPress site.
+* The WC Telegram Subscriber Manager plugin installed and activated.
 * A Telegram bot.
 * A private channel with your bot already invited to the channel.
 
