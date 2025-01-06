@@ -1,1 +1,3 @@
-Welcome!
+Welcome to the **Subscriber Manager for Telegram** plugin help documentation. This wiki covers [Subscriber Manager Lite for Telegram](https://wordpress.org/plugins/wctlgm-subscriber-manager-lite/) as well as the [Subscriber Manager Pro for Telegram](https://checkout.freemius.com/plugin/16907/plan/28189/) versions of the plugin. 
+
+This guide is intended to support with getting the plugin setup and working on your WordPress site.
